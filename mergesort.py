@@ -12,7 +12,7 @@ def merge(arr1, arr2):
             i -= 1
             j += 1
         else:
-            breaks
+            break
 
     print(arr1)
     print(arr2)
