@@ -4,7 +4,7 @@ import math
 import os
 import random
 import re
-import syss
+import sys
 
 #
 # Complete the 'miniMaxSum' function below.
