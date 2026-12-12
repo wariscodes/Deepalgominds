@@ -1,6 +1,6 @@
 #!/bin/python3
 
-import maths
+import math
 import os
 import random
 import re
