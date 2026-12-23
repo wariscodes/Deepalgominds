@@ -9,7 +9,7 @@ for i in range(len(arr)):
     if arr[i] > largest:
         largest = arr[i]
         
-print("Largest Element in Array :",largest)
+print("Largest Element in Array :",largest
 
 # Direct Normal Element
 
