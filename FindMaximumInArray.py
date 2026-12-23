@@ -3,7 +3,7 @@
 
 arr = [2 , 8 , 10 , 4 , 7 , 20 , 100 , 30 , 50]
 
-largest = arr
+largest = arr[0]
 
 for i in range(len(arr)):
     if arr[i] > largest:
